@@ -41,8 +41,8 @@ button.sec{background:var(--bg);color:var(--ink);border:1px solid var(--line);bo
 .hint{font-size:12px;color:var(--mute);margin-top:8px}
 .empty{text-align:center;color:var(--mute);padding:24px 0}
 .bloc{margin:0 0 16px}
-.stack{position:relative;height:276px;margin-bottom:6px}
-.sheet{position:absolute;inset:0;background:#fffdf7;color:#2b2420;border-radius:12px;overflow:hidden;text-align:center;transform-origin:50% 0;touch-action:pan-y;box-shadow:0 1px 0 #e3d9c8,0 4px 0 -1px #efe6d6,0 8px 0 -2px #e6dcc9,0 10px 14px rgba(0,0,0,.2)}
+.stack{display:grid;margin-bottom:14px}
+.sheet{grid-area:1/1;position:relative;display:flex;flex-direction:column;min-height:390px;background:#fffdf7;color:#2b2420;border-radius:12px;overflow:hidden;text-align:center;transform-origin:50% 0;touch-action:pan-y;box-shadow:0 1px 0 #e3d9c8,0 4px 0 -1px #efe6d6,0 8px 0 -2px #e6dcc9,0 10px 14px rgba(0,0,0,.2)}
 .sheet.under{box-shadow:none}
 .sheet.off{transition:transform .45s ease-in,opacity .45s;transform:translateY(-44px) rotate(-7deg);opacity:0}
 .top{background:#a8322d;color:#fff;font-weight:700;letter-spacing:.06em;font-size:14px;padding:0 0 8px}
@@ -54,9 +54,12 @@ button.sec{background:var(--bg);color:var(--ink);border:1px solid var(--line);bo
 .cc{font-size:12px;color:#7a6e64;margin:2px 10px 0}
 .evs{margin:8px 12px 0;font-size:13px;font-weight:700;color:#a8322d}
 .ctl{display:flex;gap:8px;justify-content:center}
-.quote{margin:26px 0 0;padding:18px 8px 0;text-align:center;border-top:1px solid var(--line)}
-.qt{font-size:17px;font-style:italic;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
-.qk{font-size:12px;color:var(--mute);margin:8px 0 12px;text-transform:uppercase;letter-spacing:.06em}
+.quote{margin:auto 14px 0;padding:12px 0 10px;border-top:1px dashed #d8cbb5}
+.sheet .top{flex:none}
+.qt{font-size:15px;font-style:italic;line-height:1.5;white-space:pre-line;overflow-wrap:anywhere;padding-top:0}
+.qk{display:flex;justify-content:center;align-items:center;gap:8px;font-size:11px;color:#7a6e64;margin-top:6px;text-transform:uppercase;letter-spacing:.06em}
+.qn{font:inherit;text-transform:none;letter-spacing:0;background:none;border:1px solid #d8cbb5;border-radius:99px;color:#7a6e64;padding:3px 10px;cursor:pointer}
+.evs{margin-bottom:8px!important}
 .side{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:8px;align-self:stretch}
 .acts{display:flex;margin:-4px -4px 0 0}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
@@ -103,7 +106,6 @@ button.sec{background:var(--bg);color:var(--ink);border:1px solid var(--line);bo
 </div>
 <p class="hint" id="bkMsg"></p>
 </details>
-<section class="quote"><div class="qt" id="qText"></div><div class="qk" id="qKind"></div><button class="sec" id="qNext" type="button">Câu khác</button></section>
 </main>
 
 <script>
@@ -163,7 +165,8 @@ function sheetHTML(off){
   var ev=[];if(l[0]===1)ev.push('Mùng 1');if(l[0]===15)ev.push('Rằm');
   items.forEach(function(e){var o=nextOcc(e,d);if(o&&o.getTime()===d.getTime())ev.push(e.name);});
   var evh=ev.length?'<div class="evs">'+ev.slice(0,3).map(esc).join(' · ')+(ev.length>3?' · +'+(ev.length-3):'')+'</div>':'';
-  return '<div class="top"><div class="holes"><i></i><i></i><i></i><i></i></div>THÁNG '+(d.getMonth()+1)+' · '+d.getFullYear()+'</div><div class="bigd">'+d.getDate()+'</div><div class="wd">'+WD[d.getDay()]+'</div><div class="lun">Ngày '+l[0]+' tháng '+l[1]+(l[3]?' nhuận':'')+' âm lịch</div><div class="cc">Ngày '+dcc+' · Tháng '+mcc+' · Năm '+ycc+'</div>'+evh;
+  var q=Q[quoteFor(d)];
+  return '<div class="top"><div class="holes"><i></i><i></i><i></i><i></i></div>THÁNG '+(d.getMonth()+1)+' · '+d.getFullYear()+'</div><div class="bigd">'+d.getDate()+'</div><div class="wd">'+WD[d.getDay()]+'</div><div class="lun">Ngày '+l[0]+' tháng '+l[1]+(l[3]?' nhuận':'')+' âm lịch</div><div class="cc">Ngày '+dcc+' · Tháng '+mcc+' · Năm '+ycc+'</div>'+evh+'<div class="quote"><div class="qt">'+esc(q[1])+'</div><div class="qk">'+esc(q[0])+'<button type="button" class="qn">↻ Câu khác</button></div></div>';
 }
 var blocOff=0,tearing=false;
 function blocRender(){var a=document.getElementById('shTop');if(!a)return;a.innerHTML=sheetHTML(blocOff);document.getElementById('shUnder').innerHTML=sheetHTML(blocOff+1);document.getElementById('bHome').style.visibility=blocOff?'visible':'hidden';}
@@ -174,8 +177,8 @@ function tear(){
   setTimeout(function(){blocOff++;a.style.transition='none';a.classList.remove('off');blocRender();void a.offsetWidth;a.style.transition='';tearing=false;},460);
 }
 var Q=[['Ca dao','Công cha như núi Thái Sơn,\nNghĩa mẹ như nước trong nguồn chảy ra.\nMột lòng thờ mẹ kính cha,\nCho tròn chữ hiếu mới là đạo con.'],['Ca dao','Bầu ơi thương lấy bí cùng,\nTuy rằng khác giống nhưng chung một giàn.'],['Ca dao','Nhiễu điều phủ lấy giá gương,\nNgười trong một nước phải thương nhau cùng.'],['Ca dao','Một cây làm chẳng nên non,\nBa cây chụm lại nên hòn núi cao.'],['Ca dao','Lời nói chẳng mất tiền mua,\nLựa lời mà nói cho vừa lòng nhau.'],['Ca dao','Trăm năm bia đá thì mòn,\nNghìn năm bia miệng vẫn còn trơ trơ.'],['Ca dao','Chim có tổ, người có tông,\nNhư cây có cội, như sông có nguồn.'],['Ca dao','Anh em như thể tay chân,\nRách lành đùm bọc, dở hay đỡ đần.'],['Tục ngữ','Uống nước nhớ nguồn.'],['Tục ngữ','Ăn quả nhớ kẻ trồng cây.'],['Tục ngữ','Cây có cội, nước có nguồn.'],['Tục ngữ','Lá lành đùm lá rách.'],['Tục ngữ','Thương người như thể thương thân.'],['Tục ngữ','Một điều nhịn, chín điều lành.'],['Tục ngữ','Có công mài sắt, có ngày nên kim.'],['Tục ngữ','Gần mực thì đen, gần đèn thì rạng.'],['Tục ngữ','Đi một ngày đàng, học một sàng khôn.'],['Tục ngữ','Học ăn, học nói, học gói, học mở.'],['Tục ngữ','Nước chảy đá mòn.'],['Tục ngữ','Ở hiền gặp lành.'],['Tục ngữ','Tốt gỗ hơn tốt nước sơn.'],['Tục ngữ','Kiến tha lâu cũng đầy tổ.'],['Tục ngữ','Có chí thì nên.'],['Tục ngữ','Thua keo này, bày keo khác.'],['Tục ngữ','Cái nết đánh chết cái đẹp.'],['Tục ngữ','Lời chào cao hơn mâm cỗ.'],['Tục ngữ','Nhất nghệ tinh, nhất thân vinh.'],['Tục ngữ','Đói cho sạch, rách cho thơm.'],['Tục ngữ','Giấy rách phải giữ lấy lề.'],['Tục ngữ','Một con ngựa đau, cả tàu bỏ cỏ.'],['Lời dạy xưa','Dĩ hòa vi quý.']];
-var qLast=-1;
-function qShow(){var i;do{i=Math.floor(Math.random()*Q.length);}while(i===qLast&&Q.length>1);qLast=i;document.getElementById('qText').textContent=Q[i][1];document.getElementById('qKind').textContent=Q[i][0];}
+var qMap={};
+function quoteFor(d,again){var k=d.getTime(),old=qMap[k],i=old;if(old==null||again){do{i=Math.floor(Math.random()*Q.length);}while(i===old&&Q.length>1);qMap[k]=i;}return i;}
 function nextLunarDay(n,from){for(var i=0;i<45;i++){var d=new Date(from.getFullYear(),from.getMonth(),from.getDate()+i);if(solar2lunar(d.getDate(),d.getMonth()+1,d.getFullYear())[0]===n)return d;}return null;}
 function chips(){var a=document.getElementById('tLe'),b=document.getElementById('tMon');a.textContent=(prefs.le?'✓ ':'')+'Lễ & Tết';b.textContent=(prefs.mon?'✓ ':'')+'Mùng 1 & Rằm hàng tháng';a.className='chip'+(prefs.le?' on':'');b.className='chip'+(prefs.mon?' on':'');}
 function render(){
@@ -239,7 +242,7 @@ function render(){
   document.getElementById('tMon').onclick=function(){prefs.mon=!prefs.mon;savePrefs();render();};
   render();
   cloudInit();
-  qShow();document.getElementById('qNext').onclick=qShow;
+  document.getElementById('shTop').addEventListener('click',function(e){if(tearing||!e.target.closest('.qn'))return;var t=midnight(new Date());quoteFor(new Date(t.getFullYear(),t.getMonth(),t.getDate()+blocOff),true);blocRender();});
 })();
 </script>
 </body>
