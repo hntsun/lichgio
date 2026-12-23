@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lịch giỗ & lễ âm lịch</title>
+<meta name="claude:search" content="Ứng dụng lịch giỗ và lễ âm lịch: lưu ngày giỗ, tự đổi sang ngày dương, hiện số ngày còn lại và sắp theo ngày gần nhất. Thêm, sửa, xóa từng mục, bật tắt các lễ có sẵn, sao lưu dữ liệu. Đầu trang có tờ lịch bloc xé từng ngày, giao diện thẻ danh sách, cuối trang có câu ca dao tục ngữ ngẫu nhiên, nền sáng ấm, icon hoa sen và ba nén nhang. Tương tự lịch vạn niên hoặc lịch âm.">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAwFBMVEX79tv+6eb/4+v/4+r94+j91dP5vs37vND4vMz4vMv4vMr4usv27tH269D06s3r16/ovKOkz319yF98yF58xl52x1n3tsj4s8j2s8b2s8X1s8X3scb1rMH1qL70qL70qL36psL0p7nysXzwtEngtKHVr5nxmbPuk67uk63uk6zukqzpkqDNjXrEZmKxQz+pNTCqNDCpNDCpNC+pNC6nNC2pMy6oMy2nMyypMi6oMi6oMi2oMiynLyqlLCekKSWjJiKnWLZoAAAOpUlEQVR42u2dC3eqOBeGXXMqqHhvRUWqhxmkF24jfjijEPj//2p2wkVIwFtppetrZs1apSeBh503704C1sbhG5bGD/R3h3ahfDdo10fId78XtOtbhmGh7XeC3h0OxnC4tj8p1p8E7duquh4ayP1W8kCmqqpDM3C+1UAMzSEE2/Z23wh659lrCLUVbL8R9MEJjOH6k/RRETSbSpzApKCrSzfVQBekEga6wnTTqIYZp5I8EZYHto/tiTr3hI5TiZN1ip3nwUBU06RYVOe+0HEqyQ66bYAtz/D/PVHnzvJAmBDC6maCv84nF7bO3Qci8bdMGJ0gyi3+rrzOvaG3yFJxGBPGOLWY2dRC16mBT/tGNv/Fgc4PO6rO/aHzrpwG2jmdbu4MTcwiBUoUnfe3fJ3aRdpFRgFe7SKd5D/nOOSYaWmuTi0GIjKO+S/SAbNsydWpjeWt3VM6yNepAXS+56NxaFLeVp06qkrjUd6Ie74w0lSd+0NHQUxFHEEbtEsbRUK/G/TWzwcxVm9u7kzXuT80ygdx5zl4Lm0Gdnmde0PvmCDGGTGzTtlVGegqoJ3IlrNqiFKiQebVZXXuPRCJGBA7Dc1Op5k6d4WOACm14sgOzfR3hXXuCl2YtAEzI+CSxH4/6KJUstuhw3Z7QLtd1RO8CqGpldXu4Ft/QbH8eCQW1KldpHe++Rcppr+rc6SzSXuLYmagjnTN1qmFe2Sm/Dvf/istkeuVLAvu6NOwysaCDZ3jXRyhYwuh69wdeouY+RIDvUU1S+PR/vmx8wvkwdS5PzRQrrOKZQciW+f+cw/o/PX6uLWYCfVx9kHVqcXCdr/PZI6dvyXIf2ZnTFSdu8vjgGzLslE6ET3YodEdDLrD4zKArXPvRcCWaNjcpnEF6Ea32xgip7zOXaETLUBJiTB0v98YJimwqM6dMyLrFTR0UZ17Qhe6MgVdWOee0EX5j4YurPMD/f8gj285EL+n5UGO25E4/mmlKxMaGm/l/UmYvUMtkgsZZ4PBoN8wy6Fd3+73IbGboV2TuQcmanR7jePChI00svpdSOxmfZ6NO2iIGY00jAw0rGwb/V63X827ExVtqquYcV0eafKLXndg1we6mPHkL2oDPbA9t1QepC/UGkEzii2AplRfI+hk0k9Dg78Mur16Qbs+GFovY9QsNFWhFtB2xBSWQENXdKOuqNFqnDbqAugKbbqyx8x5o6ahGXupA3QJZOlxnaDTSLLyoFJmPeSR1ywDjaq06aqhY6OmoBl3qQU07cM0NKrUpiuDzoeSgj52RI0eMzOiTaBjtThhpTZd3dtiGXvYOzG0GjrOPnMPfq3eVM/pwfWCraWSOb+1C7AJVmzTFUNjo3aQY2rTZrfX6/ammgmHFU9Mq3wDMlatE1oKL8gEurkQeMUCyThVTkyrh0bIFAVJWsTQkiSIJvKqdbzqXkWOuUKDn0mzWQI9gwPeDOsKHRu1xUvzWRZ6Npd406rU8T4A7Tr40zaOmzPqtSZAnHPQM0nQjAYc9ZP9g3zLL4R2HT9Evo8CdNi4iVFjTBznPPRsjo+SVONuDtAIWob+zdg3Qjt+YJk6FMM6hP4m3Y2JMfPQswh6jSW98cODZeCWphX4zldCbwLbkHleEOB/zbBDdx9D92fl0OB4eze0DU2IWsqGHWy+DtpBlgYmQcpc5N9M37Mjz+uJRdBiP4b2fPONF+dRyxmvpXsOnw8NVqHwchxTYBd5I/AIdK/XWRRB9yLH8wKDFyUpaSnzym17ezdA7w4H/chMsHndJlPmXrcIetGBg14X7Frnj8iEWj/cssl+AzRkPz57aYwNMbMJNFcEzXWJ40H/MO1uSjjXQ7veXhPm+YvjmIXDjH3kofFBY4Dy/UPMUND2N+wqNKoINImZsT4FDZNro7DZLaG+HnoTFl19JsoqHdz8wUAWZ0X3Gm6+Qh7QzQXQMVq/wPIW/ayVUNA6+gJ5gN+txHkRNBluPbA0aTpNoKdTOBSzQ5QStbi6wfWqggY2Ymw9fopBo0VAX8Y3MBV6xAwlSaoPtERim7CNoIzHTyOyRhyPx/iY3A03JbeTJ78PdAwsrdejEUnWowmUx0kEDT9AGZGoj0brtRSD3wFaSaEJsaRCbDHcIIKG8I4T6OzPUCDuKmkipdDKV0Bn3AMjS+vRGIcTww1IDpmMHx+P0PjnQXoDuBPGIxzwGPuL3OPgBhE0Rh7iEAPXmAHNQeMeiH7GFXHAhzE2QAfulyQXkhEBWR09QuAAg5QEdPw4zkE/PiaySSpC1zyOVMAmGfFLkgtMpkXMLBHkx7SM4wFHQcN/xKaP0LguxpYwtXjLlPqGWZ7nwup1qo5zyCl0D9NloScjbHh5aII9Vqew5nW9r5mawuQDMx+7m0gkG9I8dNoBad3oJoEaph7O10DDNE/OMD8ST0igGyx0I1VNXDWllr9qPn3Yef+8ZYYVNt9RJOR0xEX2l0If5Y2rZpqO3v7xvmblgkMNgk7iPB5AGSXelpAOyCZqnh+Ycd1xGuvJ+Ladsmug967rQHG3/9pPj09ptAaEepKkPiwELGQo+Jex0gfk35Oq6Xi0fCc6p7uvHprsYvkIBVAQCv/B0GNSniKSiBTCi6Hje4noADoKetwpg9FT1BLX+l+YnNMnu2XVQcPZ4NTIsy0TF8MwzTgnT+IJxWj8RPgGjUbsbeRfY/x+o9HHSoZKo3iaMokzf3Q2KJbtwSXQZTt8jfMx9vzAtyzT0PUXLS4vZPKG520qnt4Bc8TwOEo7PzW38SQaffguCXXSCJ9j/Ts5o64bpmXBpbzz8W6cW3ojBAHWX8mJX9/jok+e1urz77Q8K+sRQRqMBnQWmZBf4tsarZVsG3X9NDFe4jO+koC86hByhM4t0BsnZeEBsaG/w9nwid9eSXl/0RQFrrrKFIBZJwNtnEvYk3Ey+tYAmm0Dp1AhEu/RWd8Iuqa96wZweydlUg69d/zAM3U4LUTjNSnv7y/Kavmcu3rM8Lw+Bb1+/l3UZrlSqNNDyHXTC3xnfz206+HNXAhEEuAkyqvlqqT8VkeUo6WeOFJ/l7VartJoJyF/0fBGcLlISqDdDbJN3FnZ071C95UjE2o83HLMJNbjcTlzhP2avw4WpGmjjXsNtIsCS8dCfs2dS1NOIWPq9WQczfXTgo/AJE63WyoadSmIj24FJauaQugNsgyNOg2+/eUZZhiQJAlOMoUknedz7ZZLqlNxiDTDQptLof8OTY09x4tyFhkLhGQNcOFBvz8guwnwC/X3+ZZL5YWNkmaGf18G7SLrnT4B3PfqPDP0hAK4vYc/0vLQA3Rltbyg8UpjLvryXvi2RaNg4WpqtzGvFGXBEeCHtJAjbqEoq9uoNbNg4dtgl4AmNZZPMS9leS5Cmc8X8koRm78I8K9MIeC/mqKykhfzqK4sLy+mftVMdhHZYOfKFzPLc6HdigvHCVwT6ErKH380oQKX1G4Lc/lyambO3WCecRfpeVlIjK+elI5wAjnGFjppdWhayL0s1DW9B0VDI4Np9vrO+oYstrh2pnRaDyeRCfZDq5Ntw7VEmfUQ9uoa8zcUGrRxvLy9ng3086zdaudKp3mWGaibnXyrVnv2fDbUr28vtIU0GEWfF8eizVHInYcLmHGsOxQ2116cFwij6hz03rd1OtLvL3QXzijkdltoXsSMYy3QbbkZfX56TL296La/L4UGdbD3SQtapJlbFzMT6hZNLZ6T9btG6eMcNC2Opdhi4sz9uqJwTKxb4vK0QK6Hzgda7jDM7QsFncqaOUGrI58M9WnoPXbpvKYpRQss8xXiKJE1CIxSNaVpcOr9CZ/29HyoKXXMmTEI0A/XQT+w0G1ufkIf75ruHa6xvLw6ZDbO7Q53LTTHCqTdksv1ccbyDnsm1DlodhBeZR2lBoIHYw6aCfT+dBq33jPUeZMuCvS16ijRRz7UWasGHOt0GifU+nHVkpe0UKSO1vXQrSJ9CIWihtWLzq4DCubTrqElWxE5aJkrCjR3JTNQc0Wh5mQWGm8mGO75+TT549Z4i4Zs+OSgxdZnQmdVjaHx9fG2TdEf2i5aIx6Qg1fjeMsqo+ll0aWqg24Ly6ymydaeYTno4F64heB6yCfbpJp2nDouO58L3TlCP0OI8SaqX7IVWbbD5OJ3K23LfEulJrc/F7p9vNKbadn4jVDXvXYvD1r4fmhMlVOGVyF0anrK1Ah9/3Dib92f3J/eb5Apn3Tpyiwv69SyiTb7j2yqI32hnIKuKrkcoZXF2RcTzkJb8nNMXdyp1aRxfPcx87NsfRAaT6ESarFYH5VMmFKfBubzzxbPPygKLCVSyIKrQh9l6uAWkTYUK/jogyLyrrSlT2VFKfG8KhYBseMpijzVrQveqb7gOaKDkPm2WDwrUmG/fny5RU4iKc+LxZuJLnn946KHn26wsQwIA9/uFFr1xxa2GLnNQ2ca1iZwK3n4GQXbCxB+/skVzyo/tIVAzJ7DTz5R4F32eP/SB/oOTP6C0OQ7wkdkXSxoocObIcwa3EvfSLj8LQTXxZ/Y4zmxIFI3b4vhInK8EdrOFd9Qc937HuDaEt8uiFan+evhHPLDr2YBstDmpWvf+rjyJRUH/K/FtwQhe/mOAFfGjylOIkMFuF+6IZxMt659U+XaN2s2fmjpAs9zHQEuCQxCp8PxvKCbBn5yUYoMzIYZNTy2JA0t8uGeT37XdIOQZeoSnxZOxA+Fw9BSy6KNo6xaYYgfXIOC0yJBQ1T6XLbSd5hc148MkHwMCr9g4ofI2dgoMNWH4gdFD6oZIHvjoNDHL7rELbHJ+bd8Q9RNnyhywQAhtAFCKAwCuDB50cFxgtAymuwjuaZhhYHjJA2DIISGuL1/40flbv+UnLPBn9Ajb02lwxRCaRmrZvbhZ3MFyMhxMg0d0nDjfPWn5ErvxfbDAJaWhqFLkm6ABOwg9O2Kv7yv8q9lc23HRyEUUAEU5Dt25d83+BnfJYdzp41VYF+V5+4L/enlB/oH+gf6B/oH+gf6B/rbQv8H8WsiFdZja5kAAAAASUVORK5CYII=">
+<style>
+:root{--bg:#faf6ef;--card:#fff;--ink:#2b2420;--mute:#7a6e64;--line:#e8dfd2;--red:#a8322d;--redbg:#f7e4e1;--gold:#8a6a1f;--goldbg:#f6ecd0;--ok:#2f6b3f;--okbg:#e0f0e4;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1816;--card:#26211e;--ink:#f0e8df;--mute:#a89c90;--line:#3a332e;--red:#e48a84;--redbg:#43251f;--gold:#e2c06a;--goldbg:#3b3219;--ok:#8fd09f;--okbg:#1f3526;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1816;--card:#26211e;--ink:#f0e8df;--mute:#a89c90;--line:#3a332e;--red:#e48a84;--redbg:#43251f;--gold:#e2c06a;--goldbg:#3b3219;--ok:#8fd09f;--okbg:#1f3526;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:560px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:22px;margin:0 0 4px}
+.today{color:var(--mute);font-size:14px;margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px;display:flex;gap:12px;align-items:center}
+.date{min-width:58px;text-align:center;border-radius:10px;padding:6px 4px;background:var(--goldbg);color:var(--gold)}
+.date b{display:block;font-size:20px;line-height:1.1}
+.date span{font-size:12px}
+.card.gio .date{background:var(--redbg);color:var(--red)}
+.info{flex:1;min-width:0}
+.name{font-weight:600;overflow-wrap:anywhere}
+.sub{font-size:13px;color:var(--mute)}
+.note{font-size:13px;margin-top:2px;overflow-wrap:anywhere}
+.badge{font-size:12px;font-weight:600;padding:3px 8px;border-radius:99px;background:var(--line);color:var(--ink);white-space:nowrap}
+.badge.soon{background:var(--redbg);color:var(--red)}
+.badge.now{background:var(--okbg);color:var(--ok)}
+.del{border:0;background:none;color:var(--mute);font-size:20px;padding:4px 6px;cursor:pointer}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:14px 0}
+summary{font-weight:600;cursor:pointer}
+label{display:block;font-size:13px;color:var(--mute);margin:10px 0 4px}
+input,select,textarea,button.pri{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
+.row{display:flex;gap:8px}.row>*{flex:1}
+button.pri{background:var(--red);color:#fff;border-color:var(--red);font-weight:600;margin-top:14px;cursor:pointer}
+button.sec{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer}
+.hint{font-size:12px;color:var(--mute);margin-top:8px}
+.empty{text-align:center;color:var(--mute);padding:24px 0}
+.bloc{margin:0 0 16px}
+.stack{position:relative;height:276px;margin-bottom:6px}
+.sheet{position:absolute;inset:0;background:#fffdf7;color:#2b2420;border-radius:12px;overflow:hidden;text-align:center;transform-origin:50% 0;touch-action:pan-y;box-shadow:0 1px 0 #e3d9c8,0 4px 0 -1px #efe6d6,0 8px 0 -2px #e6dcc9,0 10px 14px rgba(0,0,0,.2)}
+.sheet.under{box-shadow:none}
+.sheet.off{transition:transform .45s ease-in,opacity .45s;transform:translateY(-44px) rotate(-7deg);opacity:0}
+.top{background:#a8322d;color:#fff;font-weight:700;letter-spacing:.06em;font-size:14px;padding:0 0 8px}
+.holes{display:flex;justify-content:space-around;padding:7px 44px 6px}
+.holes i{width:9px;height:9px;border-radius:50%;background:#fffdf7;opacity:.9}
+.bigd{font-size:84px;line-height:1;font-weight:800;color:#a8322d;margin-top:8px}
+.wd{font-size:18px;font-weight:700;margin-top:2px}
+.lun{font-size:15px;margin-top:6px}
+.cc{font-size:12px;color:#7a6e64;margin:2px 10px 0}
+.evs{margin:8px 12px 0;font-size:13px;font-weight:700;color:#a8322d}
+.ctl{display:flex;gap:8px;justify-content:center}
+.quote{margin:26px 0 0;padding:18px 8px 0;text-align:center;border-top:1px solid var(--line)}
+.qt{font-size:17px;font-style:italic;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+.qk{font-size:12px;color:var(--mute);margin:8px 0 12px;text-transform:uppercase;letter-spacing:.06em}
+.side{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:8px;align-self:stretch}
+.acts{display:flex;margin:-4px -4px 0 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.chip{font:inherit;font-size:13px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer}
+.chip.on{background:var(--goldbg);color:var(--gold);border-color:var(--gold)}
+.sect{font-size:13px;font-weight:600;color:var(--mute);margin:18px 0 8px;text-transform:uppercase;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<main>
+<h1>Lịch giỗ & lễ âm lịch</h1>
+<div class="bloc">
+<div class="stack"><div class="sheet under" id="shUnder"></div><div class="sheet" id="shTop"></div></div>
+<div class="ctl"><button class="sec" id="bPrev" type="button">‹ Tờ trước</button><button class="sec" id="bHome" type="button" style="visibility:hidden">Hôm nay</button><button class="sec" id="bTear" type="button">Xé tờ ›</button></div>
+</div>
+<p class="today" id="today"></p>
+<div class="chips"><button type="button" class="chip" id="tLe"></button><button type="button" class="chip" id="tMon"></button></div>
+<div id="list"></div>
+
+<details id="addBox">
+<summary id="addSum">＋ Thêm ngày giỗ / lễ</summary>
+<label for="fName">Tên (vd: Giỗ ông nội)</label>
+<input id="fName" maxlength="60">
+<label for="fType">Loại</label>
+<select id="fType"><option value="gio">Ngày giỗ</option><option value="le">Lễ / sự kiện</option></select>
+<div class="row">
+<div><label for="fDay">Ngày âm</label><select id="fDay"></select></div>
+<div><label for="fMonth">Tháng âm</label><select id="fMonth"></select></div>
+</div>
+<label for="fNote">Ghi chú (không bắt buộc)</label>
+<input id="fNote" maxlength="120">
+<button class="pri" id="btnAdd" type="button">Lưu</button>
+<button class="sec" id="btnCancel" type="button" style="display:none;width:100%;margin-top:8px">Hủy sửa</button>
+<p class="hint">Giỗ luôn tính vào tháng thường. Nếu tháng đó chỉ có 29 ngày mà bạn chọn ngày 30, app sẽ lùi về ngày 29.</p>
+</details>
+
+<details>
+<summary>Sao lưu / khôi phục</summary>
+<p class="hint">Dữ liệu được lưu trên máy này và, nếu bạn đang đăng nhập Claude, lưu cả theo tài khoản. Vẫn nên sao chép cất ở chỗ khác (Ghi chú, tin nhắn cho chính mình) cho chắc.</p>
+<textarea id="bk" rows="4" placeholder="Dán dữ liệu sao lưu vào đây để khôi phục"></textarea>
+<div class="row" style="margin-top:8px">
+<button class="sec" id="btnExp" type="button">Sao chép dữ liệu</button>
+<button class="sec" id="btnImp" type="button">Khôi phục</button>
+</div>
+<p class="hint" id="bkMsg"></p>
+</details>
+<section class="quote"><div class="qt" id="qText"></div><div class="qk" id="qKind"></div><button class="sec" id="qNext" type="button">Câu khác</button></section>
+</main>
+
+<script>
+/* Thuật toán âm lịch Việt Nam (Hồ Ngọc Đức), múi giờ UTC+7 */
+var TZ=7;
+function INT(d){return Math.floor(d);}
+function jdFromDate(dd,mm,yy){var a=INT((14-mm)/12),y=yy+4800-a,m=mm+12*a-3;var jd=dd+INT((153*m+2)/5)+365*y+INT(y/4)-INT(y/100)+INT(y/400)-32045;if(jd<2299161)jd=dd+INT((153*m+2)/5)+365*y+INT(y/4)-32083;return jd;}
+function jdToDate(jd){var a,b,c;if(jd>2299160){a=jd+32044;b=INT((4*a+3)/146097);c=a-INT((b*146097)/4);}else{b=0;c=jd+32082;}var d=INT((4*c+3)/1461),e=c-INT((1461*d)/4),m=INT((5*e+2)/153);return[e-INT((153*m+2)/5)+1,m+3-12*INT(m/10),b*100+d-4800+INT(m/10)];}
+function newMoonDay(k,tz){var T=k/1236.85,T2=T*T,T3=T2*T,dr=Math.PI/180;var J=2415020.75933+29.53058868*k+0.0001178*T2-0.000000155*T3;J+=0.00033*Math.sin((166.56+132.87*T-0.009173*T2)*dr);var M=359.2242+29.10535608*k-0.0000333*T2-0.00000347*T3,Mp=306.0253+385.81691806*k+0.0107306*T2+0.00001236*T3,F=21.2964+390.67050646*k-0.0016528*T2-0.00000239*T3;var C=(0.1734-0.000393*T)*Math.sin(M*dr)+0.0021*Math.sin(2*dr*M);C+=-0.4068*Math.sin(Mp*dr)+0.0161*Math.sin(dr*2*Mp)-0.0004*Math.sin(dr*3*Mp)+0.0104*Math.sin(dr*2*F)-0.0051*Math.sin(dr*(M+Mp))-0.0074*Math.sin(dr*(M-Mp))+0.0004*Math.sin(dr*(2*F+M))-0.0004*Math.sin(dr*(2*F-M))-0.0006*Math.sin(dr*(2*F+Mp))+0.0010*Math.sin(dr*(2*F-Mp))+0.0005*Math.sin(dr*(2*Mp+M));var dt=T<-11?0.001+0.000839*T+0.0002261*T2-0.00000845*T3-0.000000081*T*T3:-0.000278+0.000265*T+0.000262*T2;return INT(J+C-dt+0.5+tz/24);}
+function sunLong(jdn,tz){var T=(jdn-2451545.5-tz/24)/36525,T2=T*T,dr=Math.PI/180;var M=357.5291+35999.0503*T-0.0001559*T2-0.00000048*T*T2,L0=280.46645+36000.76983*T+0.0003032*T2;var DL=(1.9146-0.004817*T-0.000014*T2)*Math.sin(dr*M)+(0.019993-0.000101*T)*Math.sin(dr*2*M)+0.00029*Math.sin(dr*3*M);var L=(L0+DL)*dr;L-=Math.PI*2*INT(L/(Math.PI*2));return INT(L/Math.PI*6);}
+function lunarMonth11(yy,tz){var off=jdFromDate(31,12,yy)-2415021,k=INT(off/29.530588853),nm=newMoonDay(k,tz);if(sunLong(nm,tz)>=9)nm=newMoonDay(k-1,tz);return nm;}
+function leapOffset(a11,tz){var k=INT((a11-2415021.076998695)/29.530588853+0.5),last=0,i=1,arc=sunLong(newMoonDay(k+i,tz),tz);do{last=arc;i++;arc=sunLong(newMoonDay(k+i,tz),tz);}while(arc!=last&&i<14);return i-1;}
+function solar2lunar(dd,mm,yy){var dn=jdFromDate(dd,mm,yy),k=INT((dn-2415021.076998695)/29.530588853),ms=newMoonDay(k+1,TZ);if(ms>dn)ms=newMoonDay(k,TZ);var a11=lunarMonth11(yy,TZ),b11=a11,ly;if(a11>=ms){ly=yy;a11=lunarMonth11(yy-1,TZ);}else{ly=yy+1;b11=lunarMonth11(yy+1,TZ);}var ld=dn-ms+1,diff=INT((ms-a11)/29),leap=0,lm=diff+11;if(b11-a11>365){var lo=leapOffset(a11,TZ);if(diff>=lo){lm=diff+10;if(diff==lo)leap=1;}}if(lm>12)lm-=12;if(lm>=11&&diff<4)ly-=1;return[ld,lm,ly,leap];}
+function lunar2solar(ld,lm,ly,leap){var a11,b11;if(lm<11){a11=lunarMonth11(ly-1,TZ);b11=lunarMonth11(ly,TZ);}else{a11=lunarMonth11(ly,TZ);b11=lunarMonth11(ly+1,TZ);}var k=INT(0.5+(a11-2415021.076998695)/29.530588853),off=lm-11;if(off<0)off+=12;if(b11-a11>365){var lo=leapOffset(a11,TZ),lf=lo-2;if(lf<0)lf+=12;if(leap!=0&&lm!=lf)return null;if(leap!=0||off>=lo)off+=1;}return jdToDate(newMoonDay(k+off,TZ)+ld-1);}
+
+/* Ứng dụng */
+var KEY='lich-gio-v1';
+var WD=['Chủ nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'];
+var SEED=[['Tết Nguyên Đán',1,1],['Rằm tháng Giêng',15,1],['Tết Hàn Thực',3,3],['Giỗ Tổ Hùng Vương',10,3],['Lễ Phật Đản',15,4],['Tết Đoan Ngọ',5,5],['Lễ Vu Lan',15,7],['Tết Trung Thu',15,8],['Ông Táo chầu trời',23,12]];
+var items=load();
+var PK='lich-gio-prefs';
+var prefs=(function(){try{var p=JSON.parse(localStorage.getItem(PK));if(p)return{le:p.le!==false,mon:!!p.mon};}catch(e){}return{le:true,mon:false};})();
+function savePrefs(){try{localStorage.setItem(PK,JSON.stringify(prefs));}catch(e){}cloudSave();}
+var cloudDoc=null,cloudT=null;
+function cloudSave(){if(!cloudDoc)return;clearTimeout(cloudT);cloudT=setTimeout(function(){try{cloudDoc.set({items:JSON.stringify(items),prefs:JSON.stringify(prefs),t:Date.now()}).catch(function(){});}catch(e){}},400);}
+function cloudInit(){
+  if(!window.claude||!claude.use)return;
+  Promise.all([claude.use('user'),claude.use('db')]).then(function(r){
+    var u=r[0],db=r[1];if(!u||!db)return;
+    return Promise.resolve(u.id()).then(function(id){
+      var ref=db.collection('data/users/'+id).doc('lich');
+      return ref.get().then(function(s){
+        cloudDoc=ref;
+        if(s.exists){
+          try{var d=s.data(),a=JSON.parse(d.items);if(Array.isArray(a)){items=a;var p=JSON.parse(d.prefs);if(p)prefs={le:p.le!==false,mon:!!p.mon};try{localStorage.setItem(KEY,JSON.stringify(items));}catch(e){}render();}}catch(e){}
+        }else cloudSave();
+      });
+    });
+  }).catch(function(){});
+}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6);}
+function load(){try{var s=localStorage.getItem(KEY);if(s){var a=JSON.parse(s);if(Array.isArray(a)){a.forEach(function(x){if(x.builtin===undefined)x.builtin=x.type==='le'&&SEED.some(function(s){return s[0]===x.name&&s[1]===x.ld&&s[2]===x.lm;});});return a;}}}catch(e){}return SEED.map(function(x){return{id:uid(),name:x[0],type:'le',builtin:true,ld:x[1],lm:x[2],note:''};});}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(items));}catch(e){}cloudSave();}
+function midnight(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate());}
+function nextOcc(e,from){var best=null,y=from.getFullYear();for(var ly=y-1;ly<=y+1;ly++){var s=lunar2solar(e.ld,e.lm,ly,0);if(!s||!s[0])continue;var l=solar2lunar(s[0],s[1],s[2]);if(l[0]!==e.ld||l[1]!==e.lm||l[3]!==0){s=lunar2solar(e.ld-1,e.lm,ly,0);if(!s)continue;}var d=new Date(s[2],s[1]-1,s[0]);if(d>=from&&(!best||d<best))best=d;}return best;}
+function p2(n){return n<10?'0'+n:''+n;}
+function el(tag,cls,txt){var x=document.createElement(tag);if(cls)x.className=cls;if(txt!=null)x.textContent=txt;return x;}
+var editId=null;
+function startEdit(e){var g=function(i){return document.getElementById(i);};editId=e.id;g('fName').value=e.name;g('fType').value=e.type;g('fDay').value=e.ld;g('fMonth').value=e.lm;g('fNote').value=e.note||'';g('btnAdd').textContent='Cập nhật';g('btnCancel').style.display='';g('addSum').textContent='✎ Đang sửa: '+e.name;var b=g('addBox');b.open=true;try{b.scrollIntoView({behavior:'smooth'});}catch(x){}g('fName').focus();}
+function resetForm(){var g=function(i){return document.getElementById(i);};editId=null;g('fName').value='';g('fNote').value='';g('btnAdd').textContent='Lưu';g('btnCancel').style.display='none';g('addSum').textContent='＋ Thêm ngày giỗ / lễ';g('addBox').open=false;}
+var CAN=['Giáp','Ất','Bính','Đinh','Mậu','Kỷ','Canh','Tân','Nhâm','Quý'],CHI=['Tý','Sửu','Dần','Mão','Thìn','Tỵ','Ngọ','Mùi','Thân','Dậu','Tuất','Hợi'];
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function sheetHTML(off){
+  var t=midnight(new Date()),d=new Date(t.getFullYear(),t.getMonth(),t.getDate()+off);
+  var l=solar2lunar(d.getDate(),d.getMonth()+1,d.getFullYear()),jd=jdFromDate(d.getDate(),d.getMonth()+1,d.getFullYear());
+  var dcc=CAN[(jd+9)%10]+' '+CHI[(jd+1)%12],mcc=CAN[(l[2]*12+l[1]+3)%10]+' '+CHI[(l[1]+1)%12],ycc=CAN[(l[2]+6)%10]+' '+CHI[(l[2]+8)%12];
+  var ev=[];if(l[0]===1)ev.push('Mùng 1');if(l[0]===15)ev.push('Rằm');
+  items.forEach(function(e){var o=nextOcc(e,d);if(o&&o.getTime()===d.getTime())ev.push(e.name);});
+  var evh=ev.length?'<div class="evs">'+ev.slice(0,3).map(esc).join(' · ')+(ev.length>3?' · +'+(ev.length-3):'')+'</div>':'';
+  return '<div class="top"><div class="holes"><i></i><i></i><i></i><i></i></div>THÁNG '+(d.getMonth()+1)+' · '+d.getFullYear()+'</div><div class="bigd">'+d.getDate()+'</div><div class="wd">'+WD[d.getDay()]+'</div><div class="lun">Ngày '+l[0]+' tháng '+l[1]+(l[3]?' nhuận':'')+' âm lịch</div><div class="cc">Ngày '+dcc+' · Tháng '+mcc+' · Năm '+ycc+'</div>'+evh;
+}
+var blocOff=0,tearing=false;
+function blocRender(){var a=document.getElementById('shTop');if(!a)return;a.innerHTML=sheetHTML(blocOff);document.getElementById('shUnder').innerHTML=sheetHTML(blocOff+1);document.getElementById('bHome').style.visibility=blocOff?'visible':'hidden';}
+function tear(){
+  if(tearing)return;var a=document.getElementById('shTop');
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){blocOff++;blocRender();return;}
+  tearing=true;a.classList.add('off');
+  setTimeout(function(){blocOff++;a.style.transition='none';a.classList.remove('off');blocRender();void a.offsetWidth;a.style.transition='';tearing=false;},460);
+}
+var Q=[['Ca dao','Công cha như núi Thái Sơn,\nNghĩa mẹ như nước trong nguồn chảy ra.\nMột lòng thờ mẹ kính cha,\nCho tròn chữ hiếu mới là đạo con.'],['Ca dao','Bầu ơi thương lấy bí cùng,\nTuy rằng khác giống nhưng chung một giàn.'],['Ca dao','Nhiễu điều phủ lấy giá gương,\nNgười trong một nước phải thương nhau cùng.'],['Ca dao','Một cây làm chẳng nên non,\nBa cây chụm lại nên hòn núi cao.'],['Ca dao','Lời nói chẳng mất tiền mua,\nLựa lời mà nói cho vừa lòng nhau.'],['Ca dao','Trăm năm bia đá thì mòn,\nNghìn năm bia miệng vẫn còn trơ trơ.'],['Ca dao','Chim có tổ, người có tông,\nNhư cây có cội, như sông có nguồn.'],['Ca dao','Anh em như thể tay chân,\nRách lành đùm bọc, dở hay đỡ đần.'],['Tục ngữ','Uống nước nhớ nguồn.'],['Tục ngữ','Ăn quả nhớ kẻ trồng cây.'],['Tục ngữ','Cây có cội, nước có nguồn.'],['Tục ngữ','Lá lành đùm lá rách.'],['Tục ngữ','Thương người như thể thương thân.'],['Tục ngữ','Một điều nhịn, chín điều lành.'],['Tục ngữ','Có công mài sắt, có ngày nên kim.'],['Tục ngữ','Gần mực thì đen, gần đèn thì rạng.'],['Tục ngữ','Đi một ngày đàng, học một sàng khôn.'],['Tục ngữ','Học ăn, học nói, học gói, học mở.'],['Tục ngữ','Nước chảy đá mòn.'],['Tục ngữ','Ở hiền gặp lành.'],['Tục ngữ','Tốt gỗ hơn tốt nước sơn.'],['Tục ngữ','Kiến tha lâu cũng đầy tổ.'],['Tục ngữ','Có chí thì nên.'],['Tục ngữ','Thua keo này, bày keo khác.'],['Tục ngữ','Cái nết đánh chết cái đẹp.'],['Tục ngữ','Lời chào cao hơn mâm cỗ.'],['Tục ngữ','Nhất nghệ tinh, nhất thân vinh.'],['Tục ngữ','Đói cho sạch, rách cho thơm.'],['Tục ngữ','Giấy rách phải giữ lấy lề.'],['Tục ngữ','Một con ngựa đau, cả tàu bỏ cỏ.'],['Lời dạy xưa','Dĩ hòa vi quý.']];
+var qLast=-1;
+function qShow(){var i;do{i=Math.floor(Math.random()*Q.length);}while(i===qLast&&Q.length>1);qLast=i;document.getElementById('qText').textContent=Q[i][1];document.getElementById('qKind').textContent=Q[i][0];}
+function nextLunarDay(n,from){for(var i=0;i<45;i++){var d=new Date(from.getFullYear(),from.getMonth(),from.getDate()+i);if(solar2lunar(d.getDate(),d.getMonth()+1,d.getFullYear())[0]===n)return d;}return null;}
+function chips(){var a=document.getElementById('tLe'),b=document.getElementById('tMon');a.textContent=(prefs.le?'✓ ':'')+'Lễ & Tết';b.textContent=(prefs.mon?'✓ ':'')+'Mùng 1 & Rằm hàng tháng';a.className='chip'+(prefs.le?' on':'');b.className='chip'+(prefs.mon?' on':'');}
+function render(){
+  blocRender();
+  var now=midnight(new Date()),tl=solar2lunar(now.getDate(),now.getMonth()+1,now.getFullYear());
+  document.getElementById('today').textContent='Hôm nay: '+WD[now.getDay()]+', '+p2(now.getDate())+'/'+p2(now.getMonth()+1)+'/'+now.getFullYear()+' · '+tl[0]+'/'+tl[1]+(tl[3]?' (nhuận)':'')+' âm lịch';
+  chips();
+  var mine=[],fest=[];
+  items.forEach(function(e){var d=nextOcc(e,now);if(!d)return;var r={e:e,d:d};if(e.builtin){if(prefs.le)fest.push(r);}else mine.push(r);});
+  if(prefs.mon){[1,15].forEach(function(n){var d=nextLunarDay(n,now);if(d)fest.push({e:{id:'m'+n,name:n===1?'Mùng 1 hàng tháng':'Rằm hàng tháng',type:'le',ld:n,lm:0,note:'',virtual:true},d:d});});}
+  var by=function(a,b){return a.d-b.d;};mine.sort(by);fest.sort(by);
+  var box=document.getElementById('list');box.textContent='';
+  function draw(rows){rows.forEach(function(r){
+    var days=Math.round((r.d-now)/864e5),e=r.e;
+    var c=el('div','card '+e.type);
+    var dt=el('div','date');dt.appendChild(el('b',null,p2(r.d.getDate())+'/'+p2(r.d.getMonth()+1)));dt.appendChild(el('span',null,WD[r.d.getDay()].replace('Thứ ','T').replace('Chủ nhật','CN')));
+    var inf=el('div','info');inf.appendChild(el('div','name',e.name));
+    inf.appendChild(el('div','sub',(e.type==='gio'?'Giỗ · ':'')+(e.virtual?'Ngày '+e.ld+' âm lịch':'Âm lịch '+e.ld+'/'+e.lm)+' · '+r.d.getFullYear()));
+    if(e.note)inf.appendChild(el('div','note',e.note));
+    var b=el('span','badge'+(days===0?' now':days<=7?' soon':''),days===0?'Hôm nay':days===1?'Ngày mai':'Còn '+days+' ngày');
+    var x=el('button','del','×');x.type='button';x.setAttribute('aria-label','Xóa '+e.name);
+    x.onclick=function(){if(confirm('Xóa “'+e.name+'”?')){items=items.filter(function(i){return i.id!==e.id;});save();render();}};
+    var side=el('div','side');if(!e.virtual){var ac=el('div','acts');var ed=el('button','del','✎');ed.type='button';ed.setAttribute('aria-label','Sửa '+e.name);ed.onclick=function(){startEdit(e);};ac.appendChild(ed);ac.appendChild(x);side.appendChild(ac);}side.appendChild(b);c.appendChild(dt);c.appendChild(inf);c.appendChild(side);box.appendChild(c);
+  });}
+  var g=function(t){box.appendChild(el('div','sect',t));};
+  g('Giỗ & sự kiện của bạn');
+  if(mine.length)draw(mine);else box.appendChild(el('div','empty','Chưa có ngày giỗ nào. Hãy thêm ở bên dưới.'));
+  if(fest.length){g('Lễ & Tết');draw(fest);}
+}
+(function init(){
+  var d=document.getElementById('fDay'),m=document.getElementById('fMonth');
+  for(var i=1;i<=30;i++)d.add(new Option(i,i));
+  for(var j=1;j<=12;j++)m.add(new Option('Tháng '+j,j));
+  document.getElementById('btnAdd').onclick=function(){
+    var n=document.getElementById('fName').value.trim();
+    if(!n){document.getElementById('fName').focus();return;}
+    var rec={name:n,type:document.getElementById('fType').value,ld:+d.value,lm:+m.value,note:document.getElementById('fNote').value.trim()};
+    if(editId){items.forEach(function(i){if(i.id===editId){i.name=rec.name;i.type=rec.type;i.ld=rec.ld;i.lm=rec.lm;i.note=rec.note;i.builtin=false;}});}else{rec.id=uid();rec.builtin=false;items.push(rec);}
+    save();resetForm();
+    document.getElementById('addBox').open=false;render();
+  };
+  var bk=document.getElementById('bk'),msg=document.getElementById('bkMsg');
+  document.getElementById('btnExp').onclick=function(){
+    bk.value=JSON.stringify(items);bk.select();
+    try{navigator.clipboard.writeText(bk.value).then(function(){msg.textContent='Đã sao chép.';},function(){msg.textContent='Hãy chạm giữ và sao chép đoạn văn bản ở trên.';});}catch(e){msg.textContent='Hãy chạm giữ và sao chép đoạn văn bản ở trên.';}
+  };
+  document.getElementById('btnImp').onclick=function(){
+    try{var a=JSON.parse(bk.value);if(!Array.isArray(a))throw 0;
+      items=a.filter(function(x){return x&&typeof x.name==='string'&&x.ld>=1&&x.ld<=30&&x.lm>=1&&x.lm<=12;}).map(function(x){return{id:uid(),name:String(x.name).slice(0,60),type:x.type==='gio'?'gio':'le',builtin:!!x.builtin,ld:+x.ld,lm:+x.lm,note:String(x.note||'').slice(0,120)};});
+      save();render();msg.textContent='Đã khôi phục '+items.length+' mục.';
+    }catch(e){msg.textContent='Dữ liệu không hợp lệ.';}
+  };
+  document.getElementById('btnCancel').onclick=resetForm;
+  document.getElementById('bTear').onclick=tear;
+  document.getElementById('bPrev').onclick=function(){if(!tearing){blocOff--;blocRender();}};
+  document.getElementById('bHome').onclick=function(){blocOff=0;blocRender();};
+  var sy=null,top=document.getElementById('shTop');
+  top.addEventListener('touchstart',function(e){sy=e.touches[0].clientY;},{passive:true});
+  top.addEventListener('touchend',function(e){if(sy!==null&&sy-e.changedTouches[0].clientY>40)tear();sy=null;},{passive:true});
+  document.getElementById('tLe').onclick=function(){prefs.le=!prefs.le;savePrefs();render();};
+  document.getElementById('tMon').onclick=function(){prefs.mon=!prefs.mon;savePrefs();render();};
+  render();
+  cloudInit();
+  qShow();document.getElementById('qNext').onclick=qShow;
+})();
+</script>
+</body>
+</html>
